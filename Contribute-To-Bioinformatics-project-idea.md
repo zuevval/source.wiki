@@ -1,0 +1,36 @@
+# Thoughts / 5 Sept 2021
+Being unable to continue the work on Angelina Reader (LVU no longer teaches at PhysMech), I'm searching for a new topic to explore.
+
+What I want:
+- Mathematics. The topic should include a decent amount of algebra, statistics, and possibly ML
+- Programming. There should be algorithms, maybe distributed programming, GPUs
+- Relevance. The results need to be applied somewhere.
+
+# Ideas / 5 Sept 2021
+
+1. Speed up an existing algorithm / a group of algorithms (in R+BioConductor / Python+BioPython) by finding bottlenecks & trying to remove/mitigate.
+1. Choose a language that is gaining popularity among bioinformaticians and implement some algorithms/tools there
+
+# Links
+
+## Speeding up
+
+1. [Rewriting R code in C++](https://adv-r.hadley.nz/rcpp.html). We may turn R functions into *inline C++* as well as `sourceCpp` (+ special comments in R). <br>
+Quotes:  
+ > NB: If you run this code, you’ll notice that meanC() is much faster than the built-in `mean()`. This is because it trades numerical accuracy for speed.
+
+ℹ️ So my research may include considering where I need a more or less accurate estimate (not only in R).
+> `var()`. Read about the approaches you can take on Wikipedia. Whenever implementing a numerical algorithm, it’s always good to check what is already known about the problem.
+
+Well said!
+> You can put R functions in an object of type `Function`
+2. Found on GitHub [searching](https://github.com/search?q=rcpp) for `rcpp` (TODO: if I return to this topic, investigate further)
+   1. [mlpack](https://cloud.r-project.org/web/packages/mlpack/index.html) (and the [repository](https://github.com/mlpack/mlpack/tree/master/src/mlpack/bindings/R)) - made on Google Summer of Code 2020, latest commit Aug 2. This is not a separate project, but *bindings for R* within the base C++ project.
+   1. [rcpp Sequential Monte Carlo](https://github.com/rcppsmc/rcppsmc) (515 CRAN downloads / month, latest commit Sept 3)
+   1. [RcppArmadillo](https://github.com/RcppCore/RcppArmadillo) -- a support for C++ Matlab(TM)-like linear algebra library "Armadillo" (590K downloads/month, latest commit August 2021)
+   1. [RcppEigen](https://github.com/RcppCore/RcppEigen) -- a support for C++ `Eigen` (398K downloads/month)
+   1. [Rcpp](https://github.com/RcppCore/Rcpp) - the source for Rcpp (+ [issues](https://github.com/RcppCore/Rcpp/issues), [example of contribution](https://github.com/RcppCore/Rcpp/pull/1139)); [Rcpp11](https://github.com/Rcpp11/Rcpp11) - a support for C++11
+   1. [RcppParallel](https://github.com/RcppCore/RcppParallel) -- `parallelFor`, `parallelReduce`
+   1. [Rcpp Gallery](https://gallery.rcpp.org/) - articles & examples on Rcpp
+   1. [RcppRoll](https://github.com/kevinushey/RcppRoll) -- popular functions (mean, median...) written in C++ (latest commit: June 2021). ℹ️ what if just switching to these may reduce some bottlenecks? This doesn't even require rewriting code in C++
+3. Googling for "Speeding up Python with Cython": [Speeding Up Python with Cython](https://code.tutsplus.com/tutorials/speeding-python-with-cython--cms-29557). ℹ️ what if I do this with `semopy`? Also, keep in mind: there is an implementation of the Cholesky decomposition for GPU
