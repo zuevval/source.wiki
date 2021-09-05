@@ -47,3 +47,22 @@ Well said!
 3. [Performance / Advanced R](http://adv-r.had.co.nz/Performance.html): Profiling/microbenchmarking; why R is slow; implementation: "The design of the R language limits its maximum theoretical performance, but GNU-R is currently nowhere near that maximum"; "...parts of R that are currently slow but could, with some effort, be made faster"; new implementations of R ("there are some exciting new implementations of R").
 > One of the most important approaches that pqR, Renjin, FastR, and Riposte are exploring is the idea of deferred evaluation. As Justin Talbot, the author of Riposte, points out: “for long vectors, R’s execution is completely memory bound. It spends almost all of its time reading and writing vector intermediates to memory”.
 4. Googling for "Speeding up Python with Cython": [Speeding Up Python with Cython](https://code.tutsplus.com/tutorials/speeding-python-with-cython--cms-29557). ℹ️ what if I do this with `semopy`? Also, keep in mind: there is an implementation of the Cholesky decomposition for GPU
+5. Other languages:
+
+<details>
+    <summary>The list of links with comments</summary>
+    <br>
+
+- [Why scientists are turning to Rust? Nature](https://www.nature.com/articles/d41586-020-03382-2) (December 2, 2020)
+> “This is huge data,” he says. “So that needs to be as fast as possible.” But that power comes at a cost: the Rust learning curve is steep.
+
+> Rust’s model uses rules to assign each piece of memory to a single owner and enforce who can access it. Code that violates those rules never gets the chance to crash — it won’t compile.
+
+> Unlike the many compilers and ancillary utilities that programmers use to build C code, Rustaceans can use a single tool, called Cargo, to compile Rust code, run tests, auto-generate documentation, upload a package to a repository and more. It also downloads and installs third-party packages automatically.
+
+> There are Rust plug-ins for popular development environments, such as Microsoft’s Visual Studio Code and JetBrains’ IntelliJ
+
+> Rust edged out C to take the top spot.
+
+- [Julia: come for the syntax, stay for the speed](https://www.nature.com/articles/d41586-019-02310-3) (Nature, 30 July 2019)
+</details>
