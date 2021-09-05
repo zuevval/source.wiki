@@ -15,16 +15,24 @@ What I want:
 
 ## Speeding up
 
-1. [Rewriting R code in C++](https://adv-r.hadley.nz/rcpp.html). We may turn R functions into *inline C++* as well as `sourceCpp` (+ special comments in R). <br>
-Quotes:  
- > NB: If you run this code, you’ll notice that meanC() is much faster than the built-in `mean()`. This is because it trades numerical accuracy for speed.
+1. [Rewriting R code in C++ / Advanced R](https://adv-r.hadley.nz/rcpp.html). We may turn R functions into *inline C++* as well as `sourceCpp` (+ special comments in R). <be>
+<details>
+    <summary>Quotes</summary>
+
+> NB: If you run this code, you’ll notice that meanC() is much faster than the built-in `mean()`. This is because it trades numerical accuracy for speed.
 
 ℹ️ So my research may include considering where I need a more or less accurate estimate (not only in R).
 > `var()`. Read about the approaches you can take on Wikipedia. Whenever implementing a numerical algorithm, it’s always good to check what is already known about the problem.
 
 Well said!
 > You can put R functions in an object of type `Function`
+</details>
+
 2. Found on GitHub [searching](https://github.com/search?q=rcpp) for `rcpp` (TODO: if I return to this topic, investigate further)
+<details>
+    <summary>The list of links with comments</summary>
+    <br>
+
    1. [mlpack](https://cloud.r-project.org/web/packages/mlpack/index.html) (and the [repository](https://github.com/mlpack/mlpack/tree/master/src/mlpack/bindings/R)) - made on Google Summer of Code 2020, latest commit Aug 2. This is not a separate project, but *bindings for R* within the base C++ project.
    1. [rcpp Sequential Monte Carlo](https://github.com/rcppsmc/rcppsmc) (515 CRAN downloads / month, latest commit Sept 3)
    1. [RcppArmadillo](https://github.com/RcppCore/RcppArmadillo) -- a support for C++ Matlab(TM)-like linear algebra library "Armadillo" (590K downloads/month, latest commit August 2021)
@@ -33,4 +41,8 @@ Well said!
    1. [RcppParallel](https://github.com/RcppCore/RcppParallel) -- `parallelFor`, `parallelReduce`
    1. [Rcpp Gallery](https://gallery.rcpp.org/) - articles & examples on Rcpp
    1. [RcppRoll](https://github.com/kevinushey/RcppRoll) -- popular functions (mean, median...) written in C++ (latest commit: June 2021). ℹ️ what if just switching to these may reduce some bottlenecks? This doesn't even require rewriting code in C++
-3. Googling for "Speeding up Python with Cython": [Speeding Up Python with Cython](https://code.tutsplus.com/tutorials/speeding-python-with-cython--cms-29557). ℹ️ what if I do this with `semopy`? Also, keep in mind: there is an implementation of the Cholesky decomposition for GPU
+
+</details>
+
+3. [Performance / Advanced R](http://adv-r.had.co.nz/Performance.html): Profiling/microbenchmarking; why R is slow; implementation: "The design of the R language limits its maximum theoretical performance, but GNU-R is currently nowhere near that maximum"; "...parts of R that are currently slow but could, with some effort, be made faster"; new implementations of R ("there are some exciting new implementations of R").
+4. Googling for "Speeding up Python with Cython": [Speeding Up Python with Cython](https://code.tutsplus.com/tutorials/speeding-python-with-cython--cms-29557). ℹ️ what if I do this with `semopy`? Also, keep in mind: there is an implementation of the Cholesky decomposition for GPU
