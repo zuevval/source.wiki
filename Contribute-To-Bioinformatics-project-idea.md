@@ -45,4 +45,5 @@ Well said!
 </details>
 
 3. [Performance / Advanced R](http://adv-r.had.co.nz/Performance.html): Profiling/microbenchmarking; why R is slow; implementation: "The design of the R language limits its maximum theoretical performance, but GNU-R is currently nowhere near that maximum"; "...parts of R that are currently slow but could, with some effort, be made faster"; new implementations of R ("there are some exciting new implementations of R").
+> One of the most important approaches that pqR, Renjin, FastR, and Riposte are exploring is the idea of deferred evaluation. As Justin Talbot, the author of Riposte, points out: “for long vectors, R’s execution is completely memory bound. It spends almost all of its time reading and writing vector intermediates to memory”.
 4. Googling for "Speeding up Python with Cython": [Speeding Up Python with Cython](https://code.tutsplus.com/tutorials/speeding-python-with-cython--cms-29557). ℹ️ what if I do this with `semopy`? Also, keep in mind: there is an implementation of the Cholesky decomposition for GPU
