@@ -94,3 +94,39 @@ Unread links:
 - [Modern C++ for HPC](https://www.exascaleproject.org/wp-content/uploads/2017/05/C-For-HPC-2019-06-121.pdf) (PDF slides / 2019)
 
 </details>
+
+## Semopy
+Googling [Semopy](https://www.google.com/search?q=semopy&sxsrf=AOaemvLrk40dQq1QCIwVGe0HCShOY-KU_A:1630835883033&ei=q5Q0YdG1AdqDxc8Po8e0wAs&start=50&sa=N&ved=2ahUKEwiRt_qLyefyAhXaQfEDHaMjDbg4KBDy0wN6BAgBEEQ&biw=1600&bih=790)
+<details>
+<summary>Links. Unread</summary>
+
+- [Georgy Meshcheryakov](https://scholar.google.com/citations?user=dUsQhHYAAAAJ&hl=en) (Google Scholar profile)
+- [Structural Equation modelling with Semopy](https://medium.com/@nimmimohandas1985/structural-equation-modelling-with-semopy-e6759f3f614b) (Medium / Sep 3, 2020)
+> Actually Semopy now has an option to visualize the results! :) -How can I find it? ...Is there a way to run repeated measures/multilevel model using semopy? (in comments)
+- [Analysis and visualisation of SEM using Python SEMOPY](https://cr-c.medium.com/analysis-and-visualisation-of-sem-using-python-semopy-structural-equation-modeling-bd6c3f463e33) (Medium / Dec 3, 2020) (no comments)
+- [How can I get standardized factor loadings with the semopy package in python?](https://stackoverflow.com/questions/64246063/how-can-i-get-standardized-factor-loadings-with-the-semopy-package-in-python) (StackOverflow / Nov 2020, answered, but not accepted)
+- [semopy - old repository](https://bitbucket.org/herrberg/semopy/src/master/) (BitBucket)
+- [Thread](https://twitter.com/rogierk/status/1172227590398140417) (Twitter, 2019, 10 retweets, + comments)
+> However, I suspect it will be hard (in the near future at least) to replace the community contributing to lavaan and semtools, on packages as well as in support (eg the google group https://groups.google.com/forum/#!msg/lavaan/LDTrUmHGgDw/iBlyx3ZyAgAJ)
+- [Semopy Visualization](https://github.com/LobbyBoy-Dray/semopy-visualization/blob/master/visualization.py) (GitHub / Oct 8 2019)
+- [Difference between manifest and observed variables](https://stats.stackexchange.com/questions/484900/difference-between-manifest-and-observed-variables) (StackExchange / Aug 28 2020)
+> I agree that this is confusing (from comments)
+- [Is there any package for SEM using Python?](https://www.quora.com/Is-there-any-package-for-structural-equation-modeling-SEM-using-Python) (Quora / Aug 1, 2019)
+> There is a new package called semopy. It compares favorably with lavaan and is full-featured, but it is designed to be used in Python, so it is much more efficient.
+- []()
+- []()
+- []()
+- []()
+
+</details>
+
+<details>
+<summary>SEM</summary>
+
+- [Principles and Practice of Structural Equation Modelling](http://repositorii.urindo.ac.id/repository2/files/original/b82f02562dfda5b0847b54046b85128bd7a5836a.pdf) (book, 2016, 554 pp)
+- []()
+- []()
+- []()
+- []()
+
+</details>
