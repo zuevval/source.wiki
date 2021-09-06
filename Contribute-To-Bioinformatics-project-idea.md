@@ -66,3 +66,31 @@ Well said!
 
 - [Julia: come for the syntax, stay for the speed](https://www.nature.com/articles/d41586-019-02310-3) (Nature, 30 July 2019)
 </details>
+
+Unread links:
+
+<details>
+<summary>Languages and Bioinformatics</summary>
+
+1. [Bioinformatics and languages - what you need to know!](https://bioinformaticsreview.com/20190714/bioinformatics-and-programming-languages-what-do-you-need-to-know/) (2019)
+1. [The tower of bioinformatics babel](https://www.iqt.org/the-tower-of-bioinformatics-babel/) (March 29 2021)
+1. [Seq: a high-performance language for bioinformatics](https://dl.acm.org/doi/10.1145/3360551) (ACM digital library / Oct 2019)
+1. [Seq - A language for bioinformatics](https://news.ycombinator.com/item?id=22107510) (Hacker News / Jan 1 2020)
+1. [A comparison of common languages for bioinformatics](https://www.researchgate.net/publication/5600272_A_comparison_of_common_programming_languages_used_in_bioinformatics/figures?lo=1) (ResearchGate / Feb 2008)
+
+</details>
+
+<details>
+<summary>Speeding up R; high performance computing</summary>
+
+- [High performance computing with applications in R](https://statmath.wu.ac.at/~schwendinger/HPC/HPC.pdf) (PDF slides)
+- [Introduction to High-Performance Computing with R](https://dirk.eddelbuettel.com/papers/useR2010hpcTutorial.pdf) (PDF slides / 2010)
+- [Empowering R with high performance computing resources for Big Data analytics](https://www.researchgate.net/publication/303543659_Empowering_R_with_High_Performance_Computing_Resources_for_Big_Data_Analytics) (ResearchGate, July 2016)
+- [CRAN task: High-performance and parallel computing with R](https://cran.r-project.org/web/views/HighPerformanceComputing.html) (CRAN / May 27 2021)
+- [Python in HPC](https://www.futurelearn.com/courses/python-in-hpc) (the on-line course). Also: [tasks (GitHub)](https://github.com/csc-training/hpc-python)
+- [Java in the High Performance Computing arena: Research, practice and experience](https://www.sciencedirect.com/science/article/pii/S0167642311001420) (Elsevier / 2013)
+- [Mixing C and Java in the High Performance Computing](https://www.mitre.org/publications/technical-papers/mixing-c-and-java-for-high-performance-computing) (the MITRE corporation / Sept 2013)
+- [High-Performance Computing](https://www.researchgate.net/publication/312515199_High-Performance_Computing) (ResearchGate / Dec 2017)
+- [Modern C++ for HPC](https://www.exascaleproject.org/wp-content/uploads/2017/05/C-For-HPC-2019-06-121.pdf) (PDF slides / 2019)
+
+</details>
