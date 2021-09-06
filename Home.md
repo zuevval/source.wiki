@@ -1,6 +1,6 @@
 Welcome to the source wiki!
 
-This is my open knowledge base. The closed part of it I prefer to keep in Google Keep (mostly because GitHub does not allow for Wiki pages in private repositories in the free plan).
+This is my open knowledge base. I prefer to keep the private part in Google Keep (mainly because GitHub does not allow you to host wiki pages in private repositories in the free plan).
 
 I tried to stick to some suggestions of this article: [Building a Second Brain](https://fortelabs.co/blog/basboverview/) (Feb 20, 2019)
 
