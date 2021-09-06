@@ -1,6 +1,8 @@
 Welcome to the source wiki!
 
-[Building a Second Brain](https://fortelabs.co/blog/basboverview/) (Feb 20, 2019)
+This is my open knowledge base. The closed part of it I prefer to keep in Google Keep (mostly because GitHub does not allow for Wiki pages in private repositories in the free plan).
+
+I tried to stick to some suggestions of this article: [Building a Second Brain](https://fortelabs.co/blog/basboverview/) (Feb 20, 2019)
 
 > As you come across social media updates, online articles, and podcasts throughout your day, instead of diving in immediately, save them for future consideration. As you begin to collect content, you’ll be able to choose which sources to consume in a deliberate way.
 
