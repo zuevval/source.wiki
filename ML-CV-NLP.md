@@ -2,6 +2,26 @@
 
 - [Пачиков Степан Александрович](https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%87%D0%B8%D0%BA%D0%BE%D0%B2,_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87) (Wikipedia) - Evernote
 
+# NLP
+
+<details>
+<summary>List</summary>
+
+- [Text annotation tools for NLP](https://itnext.io/text-annotation-tools-for-nlp-c254f8ee52f7) (Medium member-only, Aug 9, 2021)
+> Doccano is a web-based, open-source annotation tool. It supports different teams and is very easy to use.
+
+Well, it's not that easy to install Doccano on Windows
+
+> Prodigy was created by the same team behind SpaCy. <...> It is more than an annotation tool, it is integrated with SpaCy and can be used to train models as well.  <...> Prodigy is powered by active learning which means **it provides semi-automation**.
+
+Good, but $390 for one-time download is a bit too much
+
+> TagTog: web-based text annotation tool, no installation is required
+
+Good, but you cannot create public datasets
+
+</details>
+
 # Unread
 <details>
 <summary>May help Angelina Braille Reader</summary>
