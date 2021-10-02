@@ -132,6 +132,9 @@ Googling [Semopy](https://www.google.com/search?q=semopy&sxsrf=AOaemvLrk40dQq1QC
 - Found on VK:
    - [Video in Russian](https://vk.com/video-17111943_160099862)
    - [Генетика алкогольной зависимости + SEM](https://pcr.news/novosti/genetika-alkogolnoy-zavisimosti-i-antisotsialnogo-povedeniya/)
+- Found on YouTube:
+   - [What is SEM and what can we use it for? (2016, 200+ k views)](https://youtu.be/eKkESdyMG9w)
+     > SEM is not a single technique, it is an integration of measurement theory from psychology, ..., path analysis from epidemiology, simultaneous modelling from econometrics. <...> It is not fixed in stone at this point of time.
 - []()
 - []()
 - []()
