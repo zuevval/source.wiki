@@ -67,6 +67,8 @@ Well said!
 - [Julia: come for the syntax, stay for the speed](https://www.nature.com/articles/d41586-019-02310-3) (Nature, 30 July 2019)
 </details>
 
+6. Summary of Python profiling tools: [part1](http://pramodkumbhar.com/2019/05/summary-of-python-profiling-tools-part-i/) (pramodkumbhar, 2019)
+
 Unread links:
 
 <details>
