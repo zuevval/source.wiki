@@ -129,6 +129,9 @@ Googling [Semopy](https://www.google.com/search?q=semopy&sxsrf=AOaemvLrk40dQq1QC
 <summary>SEM</summary>
 
 - [Principles and Practice of Structural Equation Modelling](http://repositorii.urindo.ac.id/repository2/files/original/b82f02562dfda5b0847b54046b85128bd7a5836a.pdf) (book, 2016, 554 pp)
+- Found on VK:
+   - [Video in Russian](https://vk.com/video-17111943_160099862)
+   - [Генетика алкогольной зависимости + SEM](https://pcr.news/novosti/genetika-alkogolnoy-zavisimosti-i-antisotsialnogo-povedeniya/)
 - []()
 - []()
 - []()
