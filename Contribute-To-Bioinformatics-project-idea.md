@@ -141,3 +141,5 @@ Googling [Semopy](https://www.google.com/search?q=semopy&sxsrf=AOaemvLrk40dQq1QC
 - []()
 
 </details>
+
+`TODO` a separate page for SEM
