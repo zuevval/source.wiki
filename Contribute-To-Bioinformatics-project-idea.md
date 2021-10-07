@@ -101,6 +101,8 @@ Unread links:
 
 [Open Issues](https://gitlab.com/georgy.m/semopy/-/issues?scope=all&state=opened)
 
+[Downloads Statistics](https://pypistats.org/packages/semopy)
+
 [SemoBay](https://github.com/iganna/semobay)
 
 Googling [Semopy](https://www.google.com/search?q=semopy&sxsrf=AOaemvLrk40dQq1QCIwVGe0HCShOY-KU_A:1630835883033&ei=q5Q0YdG1AdqDxc8Po8e0wAs&start=50&sa=N&ved=2ahUKEwiRt_qLyefyAhXaQfEDHaMjDbg4KBDy0wN6BAgBEEQ&biw=1600&bih=790)
