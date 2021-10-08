@@ -140,7 +140,7 @@ Googling [Semopy](https://www.google.com/search?q=semopy&sxsrf=AOaemvLrk40dQq1QC
    - [What is SEM and what can we use it for? (2016, 200+ k views)](https://youtu.be/eKkESdyMG9w)
      > SEM is not a single technique, it is an integration of measurement theory from psychology, ..., path analysis from epidemiology, simultaneous modelling from econometrics. <...> It is not fixed in stone at this point of time.
    - [SEM (in 5 minutes + applications)](https://youtu.be/0p7fKJE4Hz0) - very inspiring
-- []()
+- [GW-SEM documentation](https://jpritikin.github.io/gwsem/StandardGWAS.html) (+ toy examples of data!!!)
 - []()
 - []()
 - []()
