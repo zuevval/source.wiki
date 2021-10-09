@@ -123,7 +123,7 @@ Googling [Semopy](https://www.google.com/search?q=semopy&sxsrf=AOaemvLrk40dQq1QC
 - [Is there any package for SEM using Python?](https://www.quora.com/Is-there-any-package-for-structural-equation-modeling-SEM-using-Python) (Quora / Aug 1, 2019)
 > There is a new package called semopy. It compares favorably with lavaan and is full-featured, but it is designed to be used in Python, so it is much more efficient.
 - [semopy - Python Package Health Score](https://snyk.io/advisor/python/semopy) ⚠️ `TODO` Show to Gerorii
-- Patents (in Russian): [2740798](https://new.fips.ru/registers-doc-view/fips_servlet?DB=RUPAT&DocNumber=2740798&TypeFile=html) (STU), [2729364](https://new.fips.ru/registers-doc-view/fips_servlet?DB=RUPAT&DocNumber=2729364&TypeFile=html) (Soy Complex)
+- Patents (in Russian): [2740798](https://new.fips.ru/registers-doc-view/fips_servlet?DB=RUPAT&DocNumber=2740798&TypeFile=html) (STU), [2729364](https://new.fips.ru/registers-doc-view/fips_servlet?DB=RUPAT&DocNumber=2729364&TypeFile=html) (Soy Complex); [summary of the project](https://fcpir.ru/upload/iblock/7aa/stageSummary_corebofs000080000lu49b9qv5ar3vj8.pdf)
 - []()
 - []()
 
