@@ -1,0 +1,3 @@
+[Fluorescency labeled PLGA particles for visualization in vitro and in vivo ](https://www.researchgate.net/publication/353481507_Fluorescently_Labeled_PLGA_Nanoparticles_for_Visualization_In_Vitro_and_In_Vivo_The_Importance_of_Dye_Properties)
+
+[Towards understanding Afghanistan pea symbiotic phenotype through the molecular modelling](https://www.researchgate.net/publication/351393623_Towards_Understanding_Afghanistan_Pea_Symbiotic_Phenotype_Through_the_Molecular_Modeling_of_the_Interaction_Between_LykX-Sym10_Receptor_Heterodimer_and_Nod_Factors) -- это про COSMO-поверхность
