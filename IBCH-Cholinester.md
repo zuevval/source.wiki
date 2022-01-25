@@ -68,7 +68,7 @@ Flat clustering algorithms VS hierarchical clustering algorithms // centroid-bas
 - DBSCAN: flat density-based clustering
 - HDBSCAN: 
 
-We define the distance between two points not as Euclidean, but as a *mutual reachability distance*: d_{mut}(a,b) = Max(c_K(a), c_K(b), d_{eucl}(a, b))
+We define the distance between two points not as Euclidean, but as a *mutual reachability distance*: d_{mut}(a,b) = Max(c_K(a), c_K(b), d_{eucl}(a, b)), where c_K(a) is the distance to the Kth nearest neighbour.
 This pushes away the sparse points from our clusters; and it satisfies the Triangle inequality holding.
 
 Building a tree, gradually increasing the radius.
