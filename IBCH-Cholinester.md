@@ -59,6 +59,23 @@ https://github.com/coaxlab/debacl
 
 DBSCAN is the place to start with density-based clustering.
 
+---
 
+[HDBSCAN, Fast Density-Based Clusteing (PyData 2018) (YouTube)](https://www.youtube.com/watch?v=dGsxd67IFiU)
 
+Flat clustering algorithms VS hierarchical clustering algorithms // centroid-based algorithms (assuming a shape of each cluster to be ~ euclidean ball) VS density-based clustering.
+- K-means / Gaussian mixture models: flat centroid-based clustering
+- DBSCAN: flat density-based clustering
+- HDBSCAN: 
 
+We define the distance between two points not as Euclidean, but as a *mutual reachability distance*: d_{mut}(a,b) = Max(c_K(a), c_K(b), d_{eucl}(a, b))
+This pushes away the sparse points from our clusters; and it satisfies the Triangle inequality holding.
+
+Building a tree, gradually increasing the radius.
+The color of a cluster in the tree represents its density.
+We are looking for clusters that exist for a long time in the hierarchy.
+
+The original algorithm is O(n^2); to make it faster, we used a sort of algorithm for solving MST problem (not Prima's) + spacial indexing trees.
+This makes it faster than DBSCAN (for some values of radius), although running HDBSCAN is equivalent to running DBSCAN for all radiuses.
+
+... I suppose HDBSCAN is one of the first things someone should try on their data
