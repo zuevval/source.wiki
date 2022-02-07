@@ -4,7 +4,12 @@
    - Wisdom of Crowd: the more (low-correlated) classifiers we use in a vote, the higher is the chance of the correct answer (provided that each classifier performs at least slightly better than a random guess)
    - Features should be descriptive (predict something)
    - Bagging (Bootstrap Aggregation): [1 2 3 4 5] -> [1 2 2 6 6] (reduces correlation between trees)
-   - Feature Selection: in a standalone tree, for each split we use a feature that minimizes in-class variation; in ensemble we use a random subset of features for each tree.
+   - Feature Selection: in a standalone tree, for each split, we use a feature that minimizes in-class variation; in the ensemble, we use a random subset of features for each tree.
+
+- A/B tests: Wikipedia
+   - Only one feature is changed
+   - Student's t-test: two samples from two normal distributions with the same variance (t-distribution: a distribution of deviation of the sample mean from the expectation); Welch's t-test: the same, but variances may be unequal.
+   - Fisher's exact test: for contingency tables. Hypergeometric distribution.
 
 # Biographies
 
