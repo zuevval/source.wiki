@@ -23,7 +23,7 @@ Initially represented as vectors of features (one per node) + bonds, molecules a
    - https://ghddi-ailab.github.io/Targeting2019-nCoV/ - database mining
  
      <img width=400 src=https://user-images.githubusercontent.com/23435506/152922956-f035669a-96f2-4685-9afc-0771fc213b12.png>
-   - Reasoning on known evidence:  (1) Species similarity: drugs inhibiting known SARS/MERS may inhibit SARS-CoViD-19; (2) broad-spectrum antiviral drugs. What if we put higher weights on molecules that are known to have antiviral activity?
+   - Reasoning on known evidence:  (1) Species similarity: drugs inhibiting known SARS/MERS may inhibit SARS-CoViD-19; (2) broad-spectrum antiviral drugs (even some drags unrelated to viruses may have effects!!!). What if we put higher weights on molecules that are known to have antiviral activity?
 
 # Biographies
 
